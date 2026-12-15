@@ -17,7 +17,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Install gh-aw extension
-        uses: github/gh-aw/actions/setup-cli@5708fc68e91fd3d7fbcf10a30d58ea0a31f7cca3  # v0.91.12
+        uses: github/gh-aw/actions/setup-cli@8320375318b28229673a6b518c5208d774f7f30c  # v1.4.8
         with:
           version: v0.62.5
       - name: Install Python dependencies
